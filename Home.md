@@ -10,7 +10,7 @@ The project uses a series of if statements to determine the outcome and change i
 
 **Description(Basic)**
 
-This project is a stripped down version of Minesweeper. 
+This project is a stripped down version of Minesweeper. It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
 
 **Results**
 
@@ -20,6 +20,6 @@ This project was very time consuming and repetitive.
 
 **Pictures**
 
-**Citations**
+**References**
 
-
+Parth, 
