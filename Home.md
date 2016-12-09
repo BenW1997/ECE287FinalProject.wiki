@@ -5,7 +5,9 @@ Welcome to the ECE287FinalProject wiki!
 **Background information**
 
 **Description(Basic)**
+
 This project is a striped down version of Minesweeper. 
+
 **Results**
 
 **Conclusion**
