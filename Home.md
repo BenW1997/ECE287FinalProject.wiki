@@ -6,6 +6,9 @@ This project was an implementation of the game Minesweeper. The bomb locations a
 
 ##**Background information**
 
+Minesweeper is a puzzle game based on logical thinking. It has a grid of X rows by Y columns and Z number of bombs. The objective is to find the location of all the bombs. You do this by first clicking on a random tile. This will lead to one of three outcomes, a blank, a number, or a bomb on that tile. Clicking to reveal anything that isn't the bomb correlates to the number of bombs that are around it. Clicking to reveal the bomb, however, causes you to lose the game. Clicking all the tiles with a blank or a number but not a bomb means you complete the objective. 
+
+
 The project uses a series of if statements to determine the outcome and change in color of the tiles. The tiles start off all green. Black tiles symbolize the tile has been turned and does not contain a bomb. The yellow color symbolizes that there is one bomb directly to the left, right, top, or bottom of the tile. The pink tile symbolizes that there is more than one bomb directly to the left, right, top, or bottom of the tile. The red tile symbolizes was selected and there was a bomb. 
 
 ##**Description(Basic)**
