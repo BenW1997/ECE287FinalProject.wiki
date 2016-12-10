@@ -1,5 +1,8 @@
 # MineSweeper Implementation on an FPGA Board
 
+## Overview
+In this project, we programmed the game of MineSweeper to be run on an an Altera DE2 board.  We used verilog to write it. 
+
 ##  **Description(High level)**
 
 This project was an implementation of the game Minesweeper. The bomb locations are set via the switches on the DE2 board, adding 2 on certain tiles depending on which ones you turn on. It uses the WASD keys in order to move a square block which we use as a cursor, and the Ctrl key to simulate a click. If the tile you select contains a bomb, the tile will turn red. Otherwise, the tiles directly to the top, bottom, left, and right may change in color depending on the number of bombs to the top, bottom, left, and right of it. If the tile does not contain the bomb it will turn black. You win when you turn all the tiles possible black tiles black. 
