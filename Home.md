@@ -1,4 +1,4 @@
-# MineSweeper Implementation on an FPGA Board
+![](https://github.com/BenW1997/ECE287FinalProject/blob/master/FullSizeRender.jpg?raw=true)# MineSweeper Implementation on an FPGA Board
 
 ## Overview
 In this project, we programmed the game of MineSweeper to be run on an an Altera DE2 board.  We used verilog to write it. 
