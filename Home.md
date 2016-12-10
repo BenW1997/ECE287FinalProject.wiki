@@ -1,4 +1,4 @@
-# Welcome to the ECE287FinalProject wiki!
+# MineSweeper Implementation on an FPGA Board
 
 ##  **Description(High level)**
 
