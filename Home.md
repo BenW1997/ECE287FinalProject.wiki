@@ -1,4 +1,4 @@
- #Welcome to the ECE287FinalProject wiki!
+ # Welcome to the ECE287FinalProject wiki!
 
  ##**Description(High level)**
 
