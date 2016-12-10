@@ -18,19 +18,22 @@ The project uses a series of if statements to determine the outcome and change i
 
 This project is a stripped down version of Minesweeper. We started off creating the game by by making a 6 by 6 grid of squares to start the game off in its initial state. Since this was such a repetitive process we used java to print out all the verilog code needed to make the size of each object and location of where it would display on the VGA screen.
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true)
+
 Above shows how we coded each location of the object.
+
 Below shows how made the size of object
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true)
 
 After we made all 36 squares in the grid, we made another object to use as a cursor to select the blocks.  With this object we had to add movement to it and we also needed to give it a selector switch. For movement we made an always block that ran off the clock. Then we had a counter that increased on the clock, and every time the count reached a certain value the block would move either left, right, up or down.  We then had buttons on the DE-2 Board be the inputs to control the four types of movements our cursor could have. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/Movement.PNG?raw=true)
- We discovered that we needed a counter value and had to move the cursor based on when that counter value reached a certain level because initially without it our cursor would just disappear when the buttons were pressed for movement. After we got our cursor to be able to move on the screen at a reasonable and visual speed, we added restrictions on each movement so that the cursor could not be moved off the screen.  Later on in the project, we decided to implement the keyboard.v file 
+ We discovered that we needed a counter value and had to move the cursor based on when that counter value reached a certain level because initially without it our cursor would just disappear when the buttons were pressed for movement. After we got our cursor to be able to move on the screen at a reasonable and visual speed, we added restrictions on each movement so that the cursor could not be moved off the screen.  Later on in the project, we decided to implement the keyboard.v file to control the cursor from a keyboard instead of the switches on the DE-2 board.  We decided to use the WASD keys, along with the left control key to use the selector key. 
+After we got a cursor working, we went to the  
 
  It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
 
 ##**Results**
 
-We initially began the project with just using the DE2 board switches but improved it by using inputs form the PS/2 keyboard. 
+We initially began the project with just using the DE2 board switches but improved it by using inputs form the PS/2 keyboard. Also add a video of our game being played along with some pictures of the board
 
 ##**Conclusion**
 
