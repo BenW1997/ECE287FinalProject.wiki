@@ -16,7 +16,15 @@ The project uses a series of if statements to determine the outcome and change i
 
 ##**Description(Basic)**
 
-This project is a stripped down version of Minesweeper. It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
+This project is a stripped down version of Minesweeper. We started off creating the game by by making a 6 by 6 grid of squares to start the game off in its initial state. Since this was such a repetitive process we used java to print out all the verilog code needed to make the size of each object and location of where it would display on the VGA screen.
+
+https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true
+This shows the location each object was shown on the screen at 
+
+ https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true
+This codes shows the size of each object in the grid.
+
+ It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
 
 ##**Results**
 
@@ -24,7 +32,7 @@ We initially began the project with just using the DE2 board switches but improv
 
 ##**Conclusion**
 
-This project was very time consuming and repetitive.
+This project was very time consuming and repetitive.  We did learn that we could use other programming languages like, Java to help us in easily creating many lines of code by just using a for loop and a print statement, and slightly changing the variables values and names.  
 
 ##**Pictures**
 
