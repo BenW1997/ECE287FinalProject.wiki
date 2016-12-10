@@ -21,7 +21,7 @@ This project is a stripped down version of Minesweeper. We started off creating 
 https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true
 This shows the location each object was shown on the screen at 
 
- https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true
+ ![]https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true
 This codes shows the size of each object in the grid.
 
  It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
