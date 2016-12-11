@@ -45,7 +45,10 @@ Below shows how made the size of object
 After we made all 36 squares in the grid, we made another object to use as a cursor to select the blocks.  With this object we had to add movement to it and we also needed to give it a selector switch. For movement we made an always block that ran off the clock. Then we had a counter that increased on the clock, and every time the count reached a certain value the block would move either left, right, up or down.  We then had buttons on the DE-2 Board be the inputs to control the four types of movements our cursor could have. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/Movement.PNG?raw=true)
  We discovered that we needed a counter value and had to move the cursor based on when that counter value reached a certain level because initially without it our cursor would just disappear when the buttons were pressed for movement. After we got our cursor to be able to move on the screen at a reasonable and visual speed, we added restrictions on each movement so that the cursor could not be moved off the screen.  Later on in the project, we decided to implement the keyboard.v file to control the cursor from a keyboard instead of the switches on the DE-2 board.  We decided to use the WASD keys, along with the left control key to use the selector key. 
-After we got a cursor working, we went to the  
+
+When we got a moving cursor to work, we worked on selecting boxes and how the board would change.  We initially created only 2 types of boxes that could be selected: ones with bombs, and empty ones.  When an empty box is selected it, the color of it changes from green to black, and when a bomb is selected it changes from green to red.  Then we added the feature where if a square is selected, the unselected squares around it will either stay green, change to yellow, or change to purple.  If the square turns yellow, it means that it is touching a bomb that in any of the cardinal directions, and if the square turns purple it means that it is touching at least 2 or more bombs in the cardinal directions.
+
+ 
 
  It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
 
