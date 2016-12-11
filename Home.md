@@ -37,7 +37,7 @@ We initially began the project with just using the DE2 board switches but improv
 
 ##**Conclusion**
 
-This project was very time consuming and repetitive.  We did learn that we could use other programming languages like, Java to help us in easily creating many lines of code by just using a for loop and a print statement, and slightly changing the variables values and names.  
+This project was very time consuming and repetitive.  We did learn that we could use other programming languages like, Java to help us in easily creating many lines of code by just using a for loop and a print statement, and slightly changing the variables values and names.  The project also showed us the difficulty of programming in such a low level language especially since this was our first exposure to Verilog. We spent a while figure out bugs and quirks with our code as well. 
 
 ##**Pictures**
 
