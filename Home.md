@@ -6,7 +6,7 @@ In this project, we programmed the game of MineSweeper to be run on an an Altera
 # Features
 
 * Included
-** 1. Tile indication for bombs around it
+* * 1. Tile indication for bombs around it
 *  * Reset switch
 * Not included
 *  * Timer 
