@@ -56,8 +56,8 @@ Then we added the feature where if a square is selected, the unselected squares 
 ###**Changing the color**
 Then in our color module, we change the color based on the value of erasebox, caution, warning, and bombAT registers. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/color.PNG?raw=true)
-
-We then added the final state to the game, that tells the player if they won or not. We does this by keeping a tracker of  
+###**Making the Winning State**
+We then added the final state to the game, that tells the player if they won or not. We does this by keeping a tracker of how many boxes we turned. Once that reached a certain value then a smiley face would appear on the screen implying that the game was won, and the player has to reset the game to start a new game.  
 
 
  It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
