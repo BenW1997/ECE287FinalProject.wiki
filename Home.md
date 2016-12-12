@@ -35,7 +35,7 @@ The project uses a series of if statements to determine the outcome and change i
 
 ##**Development Process**
 
-###**VGA**
+###***VGA***
 The first part of our development was figuring out how the VGA worked We started off creating the game by by making a 6 by 6 grid of squares to start the game off in its initial state. Since this was such a repetitive process we used java to print out all the verilog code needed to make the size of each object and location of where it would display on the VGA screen.
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true)
 
