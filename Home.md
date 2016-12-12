@@ -54,13 +54,10 @@ When we got a moving cursor to work, we worked on selecting boxes and how the bo
 Then we added the feature where if a square is selected, the unselected squares around it will either stay green, change to yellow, or change to purple.  If the square turns yellow, it means that it is touching a bomb that in any of the cardinal directions, and if the square turns purple it means that it is touching at least 2 or more bombs in the cardinal directions. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/caution_warning.PNG?raw=true)
 ###**Changing the color**
-Then in our color module, we change the color based on the value of erasebox, caution, warning, and bombAT registers. 
+Then in our color module, we change the color based on the value of erasebox, caution, warning, and bombAT registers used as inputs, and our declared previously from selecting the boxes. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/color.PNG?raw=true)
 ###**Making the Winning State**
 We then added the final state to the game, that tells the player if they won or not. We does this by keeping a tracker of how many boxes we turned. Once that reached a certain value then a smiley face would appear on the screen implying that the game was won, and the player has to reset the game to start a new game.  
-
-
- It is a six by six grid of tiles. The user tries to select all the tiles that don't contain a bomb and avoid all the rest. Neighboring tiles will change in color dependent on the number of tiles containing bombs next to it. 
 
 ##**Results**
 We got a fully working and playable implementation of MineSweeper game.  Also with the feature we made of the boxes around a selected box change color depending on if they are touching bombs or not, it makes the player be able to use logic to successfully complete the game.  We initially began the project with just using the DE2 board switches but improved it by using inputs from the PS/2 keyboard. We did however not figure out how use a Linear Shift Feedback Register to properly implement the placement of random bombs in our field.  Instead we just use the switches SW[16]-SW[2] on the DE-2 board to distribute the bombs throughout the field, each switch being flipped up equaling 2 active bombs in the field. 
