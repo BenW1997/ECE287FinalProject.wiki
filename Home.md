@@ -34,8 +34,9 @@ Minesweeper is a puzzle game based on logical thinking. It has a grid of X rows 
 The project uses a series of if statements to determine the outcome and change in color of the tiles. The tiles start off all green. Black tiles symbolize the tile has been turned and does not contain a bomb. The yellow color symbolizes that there is one bomb directly to the left, right, top, or bottom of the tile. The pink tile symbolizes that there is more than one bomb directly to the left, right, top, or bottom of the tile. The red tile symbolizes was selected and there was a bomb. 
 
 ##**Development Process**
-The first part of our development was figuring out how the VGA worked
-This project is a stripped down version of Minesweeper. We started off creating the game by by making a 6 by 6 grid of squares to start the game off in its initial state. Since this was such a repetitive process we used java to print out all the verilog code needed to make the size of each object and location of where it would display on the VGA screen.
+
+###**VGA**
+The first part of our development was figuring out how the VGA worked We started off creating the game by by making a 6 by 6 grid of squares to start the game off in its initial state. Since this was such a repetitive process we used java to print out all the verilog code needed to make the size of each object and location of where it would display on the VGA screen.
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true)
 
 Above shows how we coded each location of the object.
