@@ -70,6 +70,10 @@ Some of the most challenging parts to this project were figuring how the VGA mod
 
 ##**Pictures**
 
+##**Video Demo Link**
+
+https://youtu.be/xxoF_MCR6_0
+
 ##**References**
 
 Parth, 
