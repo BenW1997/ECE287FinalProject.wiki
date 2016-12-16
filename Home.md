@@ -1,4 +1,4 @@
-![](https://github.com/BenW1997/ECE287FinalProject/blob/master/FullSizeRender.jpg?raw=true) _MineSweeper Implementation on an FPGA Board_
+(https://github.com/BenW1997/ECE287FinalProject/blob/master/FullSizeRender.jpg?raw=true) _MineSweeper Implementation on an FPGA Board_
 
 ## Overview
 In this project, we programmed the game of MineSweeper to be run on an an Altera DE2 board.  We utilized Verilog to code the program to run it off the DE2 board using a keyboard as an input and VGA display as an output.
@@ -69,7 +69,7 @@ Some of the most challenging parts to this project were figuring how the VGA mod
 
 ##**Video Demo Link**
 
-[Click here]
+[Click Here](https://youtu.be/xxoF_MCR6_0)![]
 
 ##**References**
 
