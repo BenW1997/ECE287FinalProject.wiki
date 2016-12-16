@@ -24,7 +24,7 @@ In this project, we programmed the game of MineSweeper to be run on an an Altera
 
 ##  **Description(High level)**
 
-This project was an implementation of the game Minesweeper. The bomb locations are set via the switches on the DE2 board, adding 2 on certain tiles depending on which ones you turn on. It uses the WASD keys in order to move a square block which we use as a cursor, and the Ctrl key to simulate a click. If the tile you select contains a bomb, the tile will turn red. Otherwise, the tiles directly to the top, bottom, left, and right may change in color depending on the number of bombs to the top, bottom, left, and right of it. If the tile does not contain the bomb it will turn black. You win when you turn all the tiles possible black tiles black. 
+This project was an implementation of the game Minesweeper. The bomb locations are set via the switches on the DE2 board, adding 2 on certain tiles depending on which ones you turn on. It uses the WASD keys in order to move a square block which we use as a cursor, and the left Ctrl key to simulate a click. If the tile you select contains a bomb, the tile will turn red. Otherwise, the tiles directly to the top, bottom, left, and right may change in color depending on the number of bombs to the top, bottom, left, and right of it. If the tile does not contain the bomb it will turn black. You win when you turn all the tiles possible black tiles black. When that happens a smiley face will appear.
 
 ##**Background information**
 
@@ -44,7 +44,7 @@ Above shows how we coded each location of the object.
 Below shows how made the size of object
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/objectlocation.PNG?raw=true)
 ###**Movement**
-After we made all 36 squares in the grid, we made another object to use as a cursor to select the blocks.  With this object we had to add movement to it and we also needed to give it a selector switch. For movement we made an always block that ran off the clock. Then we had a counter that increased on the clock, and every time the count reached a certain value the block would move either left, right, up or down.  We then had buttons on the DE-2 Board be the inputs to control the four types of movements our cursor could have.  We then made a module that randomly generated bombs throughout the field, with switches  SW[16] - SW[2] each representing 2 bombs, and when flipped up they make the bombs active in the field. 
+After we made all 36 squares in the grid, we made another object to use as a cursor to select the blocks.  With this object we had to add movement to it and we also needed to give it a selector switch. For movement we made an always block that ran off the clock. A counter was set to increase on the clock, and every time the count reached a certain value the block would move either left, right, up or down. Buttons on the DE-2 Board were set to be the inputs to control the four types of movements our cursor could have.  We then made a module that randomly generated bombs throughout the field, with switches  SW[16] - SW[2] each representing 2 bombs, and when flipped up they make the bombs active in the field. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/Movement.PNG?raw=true)
  We discovered that we needed a counter value and had to move the cursor based on when that counter value reached a certain level because initially without it our cursor would just disappear when the buttons were pressed for movement. After we got our cursor to be able to move on the screen at a reasonable and visual speed, we added restrictions on each movement so that the cursor could not be moved off the screen.  Later on in the project, we decided to implement the keyboard.v file to control the cursor from a keyboard instead of the switches on the DE-2 board.  We decided to use the WASD keys, along with the left control key to use the selector key. 
 ###**Selecting Boxes**
@@ -57,23 +57,22 @@ Then we added the feature where if a square is selected, the unselected squares 
 Then in our color module, we change the color based on the value of erasebox, caution, warning, and bombAT registers used as inputs, and our declared previously from selecting the boxes. 
 ![](https://github.com/BenW1997/ECE287FinalProject/blob/master/color.PNG?raw=true)
 ###**Making the Winning State**
-We then added the final state to the game, that tells the player if they won or not. We does this by keeping a tracker of how many boxes we turned. Once that reached a certain value then a smiley face would appear on the screen implying that the game was won, and the player has to reset the game to start a new game.  
+Finally, we added the final state to the game, that tells the player if they won or not. We do this by keeping a tracker of how many boxes we turned. Once that reached a certain value then a smiley face would appear on the screen implying that the game was won, and the player has to reset the game to start a new game.  
 
 ##**Results**
-We got a fully working and playable implementation of MineSweeper game.  Also with the feature we made of the boxes around a selected box change color depending on if they are touching bombs or not, it makes the player be able to use logic to successfully complete the game.  We initially began the project with just using the DE2 board switches but improved it by using inputs from the PS/2 keyboard. We did however not figure out how use a Linear Shift Feedback Register to properly implement the placement of random bombs in our field.  Instead we just use the switches SW[16]-SW[2] on the DE-2 board to distribute the bombs throughout the field, each switch being flipped up equaling 2 active bombs in the field. 
-Also add a video of our game being played along with some pictures of the board
+We got a fully working and playable implementation of MineSweeper game.  Also with the feature we made of the boxes around a selected box change color depending on if they are touching bombs or not, it makes the player be able to use logic to successfully complete the game.  We initially began the project with just using the DE2 board switches but improved it by using inputs from the PS/2 keyboard. We did not, however, figure out how use a Linear Shift Feedback Register to properly implement the placement of random bombs in our field, instead we just use the switches SW[16]-SW[2] on the DE-2 board to distribute the bombs throughout the field, each switch being flipped up equaling 2 active bombs in the field.
 
 ##**Conclusion**
 
 This project required good time management and group communication for it to be completed on time. We also learned that it was important to use all the resources we had like the internet, professors, and our colleagues to figure out how to various things work and how to debug those things.  We did learn that we could use other programming languages like, Java to help us in easily creating many lines of code by just using a for loop and a print statement, and slightly changing the variables values and names.  The project also showed us the difficulty of programming in such a low level language especially since this was our first exposure to Verilog. We spent a while figure out bugs and quirks with our code as well.
-Some of the most challenging parts to this project were figuring how the VGA module worked, and how the keyboard module worked.  
-
-##**Pictures**
+Some of the most challenging parts to this project were figuring how the VGA module worked, and how the keyboard module worked. Thankfully, as stated above, we had our colleagues to help us with these two parts. 
 
 ##**Video Demo Link**
 
-https://youtu.be/xxoF_MCR6_0
+[Click here]
 
 ##**References**
 
-Parth, 
+Parth - VGA
+
+Isaac - keyboard
