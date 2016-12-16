@@ -76,4 +76,4 @@ Some of the most challenging parts to this project were figuring how the VGA mod
 Parth - VGA
 
 Keyboard module from Isaac Steiger https://github.com/steigeia
-     Used for our keyboard.v file
+     Used for our [keyboard.v](https://github.com/BenW1997/ECE287FinalProject/blob/master/keyboard.v) file
