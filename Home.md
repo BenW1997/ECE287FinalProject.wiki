@@ -73,7 +73,7 @@ Some of the most challenging parts to this project were figuring how the VGA mod
 
 ##**References**
 
-*  VGA Module, the VGA module we used came from Parth Patel, Ian Baker, and Yi Zhan for lines 2216 -2238, 2069- 2076, and  3309 -3525 from our [MineSweeper.v](https://github.com/BenW1997/ECE287FinalProject/blob/master/MineSweeper.v) module.
+*  VGA Module, the VGA module we used came from [Parth Patel](https://github.com/parthbarca08) for lines 2216 -2238, 2069- 2076, and  3309 -3525 from our [MineSweeper.v](https://github.com/BenW1997/ECE287FinalProject/blob/master/MineSweeper.v) module.
 
 * Keyboard module from [Isaac Steiger]( https://github.com/steigeia) 
      Used for our [keyboard.v](https://github.com/BenW1997/ECE287FinalProject/blob/master/keyboard.v) file
